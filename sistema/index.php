@@ -51,7 +51,6 @@
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body class="page page-login">
-    <?php include "includes/header.php"; ?>
     <main class="page-main">
         <section class="form-card form-card--center">
             <h2 class="form-title">Entrar no Sistema de Almoxarifado</h2>
@@ -73,6 +72,5 @@
             </form>
         </section>
     </main>
-    <?php include "includes/footer.php"; ?>
 </body>
 </html>
