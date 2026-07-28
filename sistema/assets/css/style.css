@@ -1,0 +1,259 @@
+:root {
+    color-scheme: light;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #1f2937;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+}
+
+.page-main {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.site-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    background-color: #1f4c8f;
+    color: #ffffff;
+    padding: 22px 28px;
+}
+
+.site-header__brand {
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.site-nav {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.site-nav__link {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 8px;
+}
+
+.site-nav__link:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.site-nav__link--danger {
+    background-color: #dc2626;
+    color: #ffffff;
+}
+
+.site-nav__link--danger:hover {
+    background-color: #b91c1c;
+}
+
+.site-footer {
+    background-color: #ffffff;
+    border-top: 1px solid #d1d5db;
+    padding: 18px 24px;
+    text-align: center;
+}
+
+.site-footer__text {
+    margin: 0;
+    color: #6b7280;
+    font-size: 0.95rem;
+}
+
+.page-section {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(31, 41, 55, 0.05);
+}
+
+.page-section--center {
+    text-align: center;
+}
+
+.page-title,
+.form-title,
+.section-title {
+    margin-top: 0;
+    margin-bottom: 18px;
+    font-size: 1.6rem;
+    color: #111827;
+}
+
+.home-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    justify-content: center;
+}
+
+.form-card,
+.search-form,
+.inline-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.form-card {
+    padding: 20px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background: #ffffff;
+}
+
+.form-card--center {
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+.form-row {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-label,
+.search-label {
+    font-weight: 600;
+    color: #374151;
+}
+
+.form-input,
+.form-select,
+.search-input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #ffffff;
+    font-size: 1rem;
+}
+
+.form-select {
+    appearance: none;
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.button-primary {
+    background-color: #1f4c8f;
+    color: #ffffff;
+}
+
+.button-secondary {
+    background-color: #f3f4f6;
+    color: #111827;
+    border: 1px solid #d1d5db;
+}
+
+.button-danger {
+    background-color: #dc2626;
+    color: #ffffff;
+}
+
+.button:hover {
+    opacity: 0.95;
+}
+
+.alert {
+    padding: 14px 16px;
+    border-radius: 10px;
+    font-size: 0.95rem;
+}
+
+.alert-error {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+.alert-warning {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 18px;
+}
+
+.data-table th,
+.data-table td {
+    border: 1px solid #e5e7eb;
+    padding: 12px 14px;
+    text-align: left;
+}
+
+.data-table thead {
+    background-color: #f9fafb;
+}
+
+.table-row--warning {
+    background-color: #fef2f2;
+}
+
+.table-scroll {
+    overflow-x: auto;
+}
+
+.table-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.inline-form {
+    display: inline-flex;
+}
+
+.form-radio-group {
+    gap: 10px;
+}
+
+.radio-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 720px) {
+    .site-header,
+    .site-nav {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .home-actions,
+    .table-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
